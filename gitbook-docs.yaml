@@ -6,6 +6,7 @@ site:
       key: tin-shed
       title: Tin Shed Fabrication in Gurgaon
       path: tin-shed
+      default: true
       children:
         - type: space
           key: tin-shed-guide
