@@ -1,45 +1,17 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
 site:
-  title: Tin Shed Fabrication in Gurgaon - Shree Guru Nanak Dev Ji Fabricator
-  description: Documentation and service guide for tin shed, industrial shed, roofing, iron gates, and railings fabrication in Gurgaon since 1973.
+  title: Tin Shed Fabrication in Gurgaon
   structure:
     - type: section
-      title: Tin Shed Fabrication in Gurgaon Docs
-      path: ./documentation
-
-redirects:
-  official-website: https://www.gurunanakfabricators.in/
-
-theme:
-  default: light
-  toggle: true
-  colors:
-    primary: "#1E3A5F"
-    secondary: "#D97706"
-
-header:
-  logo:
-    light: ./assets/logo-light.png
-    dark: ./assets/logo-dark.png
-  links:
-    - title: Official Website
-      url: https://www.gurunanakfabricators.in/
-      external: true
-    - title: "Call: 09899334321"
-      url: tel:09899334321
-
-footer:
-  copyright: "© 1973–2026 Shree Guru Nanak Dev Ji Fabricator. All rights reserved."
-  address: "117/16, near Hari Iron, Bada Bazar, Prem Nagar, Sector 11, Gurugram, Haryana 122001"
-  links:
-    - title: Website
-      url: https://www.gurunanakfabricators.in/
-    - title: X (Twitter)
-      url: https://x.com/SGNDJFabricator
-    - title: Facebook
-      url: https://www.facebook.com/SGNDJFabricator
-    - title: Instagram
-      url: https://www.instagram.com/shreegurunanakdevjifabricator/
-    - title: LinkedIn
-      url: https://www.linkedin.com/company/shree-guru-nanak-dev-ji-fabricator/
-    - title: Pinterest
-      url: https://www.pinterest.com/shreegurunanakdevjifabricator/
+      key: tin-shed
+      title: Tin Shed Fabrication in Gurgaon
+      path: tin-shed
+      children:
+        - type: space
+          key: tin-shed-guide
+          title: Tin Shed Guide
+          path: guide
+          default: true
+          content:
+            directory: ./
+            language: en
