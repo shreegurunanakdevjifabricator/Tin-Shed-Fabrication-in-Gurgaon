@@ -2,7 +2,7 @@ site:
   title: Tin Shed Fabrication in Gurgaon - Shree Guru Nanak Dev Ji Fabricator
   description: Documentation and service guide for tin shed, industrial shed, roofing, iron gates, and railings fabrication in Gurgaon since 1973.
   structure:
-    - key: documentation
+    - type: section
       title: Tin Shed Fabrication in Gurgaon Docs
       path: ./documentation
 
